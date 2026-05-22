@@ -3,15 +3,15 @@ My name is Matheus, nice to meet you! im a computer science student who is in lo
 about developing applications and how its done, but im really excited to figure out more about this world.
 <br><br>
 If you would like to learn more about me, here are some informations that you may be interested:
-<p>What i'm fascinated about:</p>
+<p>Some areas that fascinate me:</p>
 <ul>
-<li>Architecting softwares</li>
-<li>Back-End development</li>
+<li>Software Architecture</li>
+<li>Back-End Development</li>
 </ul>
 <p>What i'm looking for to learn:</p>
 <ul>
 <li>Cloud Computing</li>
-<li>Object Oriented Languages</li>
+<li>Object-Oriented Programming</li>
 </ul>
 
 <!--
