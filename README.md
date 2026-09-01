@@ -7,11 +7,13 @@ If you would like to learn more about me, here are some informations that you ma
 <ul>
 <li>Software Architecture</li>
 <li>Back-End Development</li>
+<li>Cloud Computing</li>
+<li>Object-Oriented Programming</li>
 </ul>
 <p>What i'm looking for to learn:</p>
 <ul>
-<li>Cloud Computing</li>
-<li>Object-Oriented Programming</li>
+<li>Advanced Back-End Techniques</li>
+<li>Data Analysis</li>
 </ul>
 
 <!--
