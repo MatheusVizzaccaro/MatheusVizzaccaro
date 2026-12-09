@@ -1,32 +1,39 @@
-## Hi there 👋
-My name is Matheus, nice to meet you! im a computer science student who is in love with learning about software development. I'm still learning
-about developing applications and how its done, but im really excited to figure out more about this world.
-<br><br>
-If you would like to learn more about me, here are some informations that you may be interested:
-<p>Some areas that fascinate me:</p>
-<ul>
-<li>Software Architecture</li>
-<li>Back-End Development</li>
-<li>Cloud Computing</li>
-<li>Object-Oriented Programming</li>
-</ul>
-<p>What i'm looking for to learn:</p>
-<ul>
-<li>Advanced Back-End Techniques</li>
-<li>Data Analysis</li>
-</ul>
+<h1 align="center">Hi there 👋</h1>
 
-<!--
-**MatheusVizzaccaro/MatheusVizzaccaro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  My name is <b>Matheus</b>, nice to meet you!
+</p>
 
-Here are some ideas to get you started:
+I'm a computer science student passionate about software development. I enjoy turning what I learn into hands-on projects, with a special interest in back-end development, cloud computing and software architecture. I'm always looking for the next thing to learn and the next problem to solve.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If you would like to know more about me, here is some information that you may find interesting.
+
+---
+
+### 🔭 Areas that fascinate me
+
+- Software Architecture
+- Back-End Development
+- Cloud Computing
+- Object-Oriented Programming
+
+### 🌱 What I'm looking to learn
+
+- Advanced Back-End Techniques
+- Data Analysis
+
+### 🛠️ Tools I work with
+
+![Java](https://img.shields.io/badge/Java-2F4858?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-2F4858?style=flat&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-2F4858?style=flat&logo=mysql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-2F4858?style=flat&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2F4858?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-2F4858?style=flat&logo=git&logoColor=white)
+
+---
+
+### 📫 Let's connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2F4858?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/matheus-vizzaccaro)
+[![Email](https://img.shields.io/badge/Email-2F4858?style=flat&logo=gmail&logoColor=white)](mailto:matheus.goncalves@sptech.school)
